@@ -1,0 +1,24 @@
+.Dark 
+{
+    background-color: rgb(31, 31, 31);
+    color: white;
+    width: 1920px;
+    height: 1080px;
+
+}
+
+.Light
+{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+button img{
+    margin: 30px 0px;
+    width: 70%; 
+}
+
+button{
+    background: none;
+    border: none;
+}
